@@ -1,0 +1,11 @@
+renglon11 <- c(20.6, 25, 18.8, 26.3)
+renglon12 <- c(21.4, 27, 19.2, 25.7)
+renglon21 <- c(20.6, 25.5, 22.9, 25.8)
+renglon22 <- c(21.4, 26.5, 23.1, 26.2)
+renglon31 <- c(17.6, 14.3, 14.8, 13.5)
+renglon32 <- c(16.4, 13.7, 15.2, 14.5)
+renglon41 <- c(17.3, 13.8, 18.2, 22.3)
+renglon42 <- c(16.7, 14.2, 19.8, 2.7)
+y <- c(renglon11,renglon12,renglon21,renglon22,renglon31,renglon32,renglon41,renglon42)
+
+factorletra <- factor(c())

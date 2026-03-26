@@ -1,0 +1,33 @@
+
+R version 4.3.2 (2023-10-31) -- "Eye Holes"
+Copyright (C) 2023 The R Foundation for Statistical Computing
+Platform: x86_64-apple-darwin20 (64-bit)
+
+R es un software libre y viene sin GARANTIA ALGUNA.
+Usted puede redistribuirlo bajo ciertas circunstancias.
+Escriba 'license()' o 'licence()' para detalles de distribucion.
+
+R es un proyecto colaborativo con muchos contribuyentes.
+Escriba 'contributors()' para obtener m'as informaci'on y
+'citation()' para saber c'omo citar R o paquetes de R en publicaciones.
+
+Escriba 'demo()' para demostraciones, 'help()' para el sistema on-line de ayuda,
+o 'help.start()' para abrir el sistema de ayuda HTML con su navegador.
+Escriba 'q()' para salir de R.
+
+Durante la inicializaci'on - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+[R.app GUI 1.80 (8281) x86_64-apple-darwin20]
+
+ADVERTENCIA: Está utilizando una configuración regional que no es UTF-8, por lo tanto, solo funcionarán los caracteres ASCII.
+Lea la sección 9 de Preguntas frecuentes de R para Mac OS X (consulte la Ayuda) y ajuste las preferencias del sistema acorde.
+[Espacio de trabajo restablecido desde /Users/enriquesalazar/.RData]
+[Historial restablecido desde /Users/enriquesalazar/.Rapp.history]
+
+> help()
+starting httpd help server ... done
+> 
